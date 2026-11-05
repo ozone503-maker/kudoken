@@ -1,0 +1,14 @@
+{
+  "rewrites": [
+    { "source": "/store", "destination": "https://fruity-puppy-store.vercel.app/?brand=kudoken" },
+    { "source": "/store/", "destination": "https://fruity-puppy-store.vercel.app/?brand=kudoken" },
+    { "source": "/store/product/:path*", "destination": "https://fruity-puppy-store.vercel.app/product/:path*?brand=kudoken" },
+    { "source": "/store/cart", "destination": "https://fruity-puppy-store.vercel.app/cart?brand=kudoken" },
+    { "source": "/store/cart/", "destination": "https://fruity-puppy-store.vercel.app/cart/?brand=kudoken" },
+    { "source": "/store/confirmation", "destination": "https://fruity-puppy-store.vercel.app/confirmation?brand=kudoken" },
+    { "source": "/store/confirmation/", "destination": "https://fruity-puppy-store.vercel.app/confirmation/?brand=kudoken" },
+    { "source": "/store/api/:path*", "destination": "https://fruity-puppy-store.vercel.app/api/:path*?brand=kudoken" },
+    { "source": "/store/cart.js", "destination": "https://fruity-puppy-store.vercel.app/cart.js" },
+    { "source": "/store/store.css", "destination": "https://fruity-puppy-store.vercel.app/store.css" }
+  ]
+}
